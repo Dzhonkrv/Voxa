@@ -1,0 +1,37 @@
+# Compilación de .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+
+# Publicaciones
+publish/
+dist/
+*.exe
+!Voxa/logo.ico
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# Python (de la versión anterior)
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y ajustes locales
+*.log
+.voxa/
+
+# Archivos temporales
+*.tmp
+*.bak
+~*
